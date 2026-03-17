@@ -28,5 +28,5 @@ func main() {
 	fmt.Print("Enter the string: ")
 	fmt.Scanln(&input)
 	output := compressString(input)
-	fmt.Println("Compressed string:", output)
+	fmt.Printf("Compressed string:%s, done", output)
 }
